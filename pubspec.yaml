@@ -1,0 +1,32 @@
+name: brumasjid_test_main
+description: BruMasjid Flutter app
+publish_to: "none"
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.2.0
+  url_launcher: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # Logo image (exists in your assets/images folder)
+    - assets/images/logo.png
+
+    # JSON data files (based on YOUR screenshot folder: "data/")
+    - data/mosques.json
+    - data/events.json
+    - data/prayer_times.json

@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Kuliah Maghrib – Tafsir Juz Amma",
+    "mosque": "Masjid Omar Ali Saifuddien",
+    "date": "Jumaat, 12 Rejab",
+    "time": "7:45 malam",
+    "featured": true
+  },
+  {
+    "title": "Qiamullail Remaja",
+    "mosque": "Jame' Asr Hassanil Bolkiah",
+    "date": "Sabtu, 20 Rejab",
+    "time": "11:30 malam",
+    "featured": false
+  }
+]

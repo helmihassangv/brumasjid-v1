@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Masjid Omar Ali Saifuddien",
+    "district": "Bandar Seri Begawan",
+    "imam": "Imam Haji Ahmad",
+    "facilities": "Aircond • Parking • Wheelchair"
+  },
+  {
+    "name": "Jame' Asr Hassanil Bolkiah",
+    "district": "Kiarong",
+    "imam": "Imam Haji Yusuf",
+    "facilities": "Aircond • Parking • Lift"
+  },
+  {
+    "name": "Masjid Lambak Kanan",
+    "district": "Brunei-Muara",
+    "imam": "Imam Haji Ali",
+    "facilities": "Parking • Classrooms"
+  }
+]
